@@ -133,6 +133,8 @@
         var c = cards[wActive];
         $('#wTag').textContent = c.dataset.tag; $('#wTitle').textContent = c.dataset.title; $('#wDesc').textContent = c.dataset.desc;
         $('#wnum').textContent = ('0' + (wActive + 1)).slice(-2);
+        $('#wTotal').textContent = ('0' + cards.length).slice(-2);
+        $('#wLink').href = c.dataset.url;
         wBottom.classList.remove('swap');
       }, 220);
     }
@@ -172,7 +174,7 @@
   /* ---------- Scene J: journey dial ---------- */
   var steps = [
     { y: '2025', when: '2025', what: 'Started BTech, Information Technology', where: 'LBS College of Engineering, Kasaragod', desc: 'The start of my degree and my first steps in programming.' },
-    { y: '2026', when: 'DBMS subject', what: 'Built the Hostel Care System', where: 'Database project', desc: 'A project to manage hostel records for my DBMS subject.' },
+    { y: '2026', when: 'DBMS subject', what: 'Built HostelCare', where: 'DBMS project', desc: 'A hostel complaint management system with student, warden and admin portals.' },
     { y: 'Now', when: 'Now', what: 'Preparing for internships', where: 'Through NxtWave', desc: 'Learning and practising toward my first internship.' },
     { y: '2029', when: '2029', what: 'Graduation (expected)', where: 'BTech, Information Technology', desc: '' },
     { y: 'Next', when: 'Next', what: 'AI Engineer', where: 'The goal I\'m working toward', desc: '' }

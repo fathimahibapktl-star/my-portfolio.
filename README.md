@@ -25,6 +25,15 @@ vercel.json       Vercel settings
 7. Journey (education timeline dial)
 8. Contact
 
+## Projects featured
+
+| Project | What it is | Live site |
+| --- | --- | --- |
+| HostelCare | Hostel complaint management system (DBMS project) | https://hostelcare-seven.vercel.app/ |
+| Park Malabar | Restaurant website with menu, reviews and table booking | https://park-malabar-restaurant.vercel.app/ |
+| ShopSphere | Online store with a smart shopping assistant | https://shopshere-sand.vercel.app/ |
+| HIBMAQ | Web development studio website, built with my brother | https://hibmaq.vercel.app/ |
+
 ## Run locally
 
 Serve the folder with any static server, for example:
