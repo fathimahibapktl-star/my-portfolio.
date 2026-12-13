@@ -4,15 +4,37 @@ Personal portfolio website of Fathima Hiba, BTech Information Technology student
 
 An animated, scroll-driven single page built with HTML, CSS and JavaScript.
 
-## Files
+## Project structure
 
-- `index.html` — the whole website
-- `images/` — photos used on the site
+```
+index.html        page content and sections
+css/style.css     design, colours, layout and responsive styles
+js/main.js        scroll animations, 3D carousel, skill bubbles, journey dial
+images/           photos used on the site
+vercel.json       Vercel settings
+```
+
+## Sections
+
+1. Hero with a moving strip of project cards
+2. "Why me" panel that shrinks into an arch with key facts
+3. About me
+4. Selected work (3D carousel)
+5. Core projects
+6. Skills (draggable bubbles)
+7. Journey (education timeline dial)
+8. Contact
 
 ## Run locally
 
-Open `index.html` in a browser.
+Serve the folder with any static server, for example:
+
+```
+python -m http.server 8000
+```
+
+then open http://localhost:8000.
 
 ## Deploy
 
-The site is static, so it can be deployed on Vercel as is (no build step, output directory `.`).
+The site is static, so it deploys on Vercel as is: import the repository, keep the framework preset as "Other", and leave the build command empty.
